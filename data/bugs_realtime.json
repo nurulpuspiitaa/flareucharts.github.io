@@ -3,62 +3,8 @@
   "chart": "Real-time",
   "source": "Bugs",
   "artist": "FLARE U (플레어 유)",
-  "updated_at": "2026-12-18T10:00:00+09:00",
+  "updated_at": "2026-12-19T08:00:00+09:00",
   "snapshots": [
-    {
-      "snapshot_time": "2026-09-19T12:00:00+09:00",
-      "date": "2026-09-19",
-      "hour": 12,
-      "platform": "Bugs",
-      "chart": "Real-time",
-      "source": "Bugs",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-19T17:00:00+09:00",
-      "date": "2026-09-19",
-      "hour": 17,
-      "platform": "Bugs",
-      "chart": "Real-time",
-      "source": "Bugs",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-19T21:00:00+09:00",
-      "date": "2026-09-19",
-      "hour": 21,
-      "platform": "Bugs",
-      "chart": "Real-time",
-      "source": "Bugs",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-20T01:00:00+09:00",
-      "date": "2026-09-20",
-      "hour": 1,
-      "platform": "Bugs",
-      "chart": "Real-time",
-      "source": "Bugs",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-20T04:00:00+09:00",
-      "date": "2026-09-20",
-      "hour": 4,
-      "platform": "Bugs",
-      "chart": "Real-time",
-      "source": "Bugs",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-20T07:00:00+09:00",
-      "date": "2026-09-20",
-      "hour": 7,
-      "platform": "Bugs",
-      "chart": "Real-time",
-      "source": "Bugs",
-      "songs": []
-    },
     {
       "snapshot_time": "2026-09-20T09:00:00+09:00",
       "date": "2026-09-20",
@@ -3681,6 +3627,15 @@
       "snapshot_time": "2026-12-18T10:00:00+09:00",
       "date": "2026-12-18",
       "hour": 10,
+      "platform": "Bugs",
+      "chart": "Real-time",
+      "source": "Bugs",
+      "songs": []
+    },
+    {
+      "snapshot_time": "2026-12-19T08:00:00+09:00",
+      "date": "2026-12-19",
+      "hour": 8,
       "platform": "Bugs",
       "chart": "Real-time",
       "source": "Bugs",
