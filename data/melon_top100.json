@@ -3,35 +3,8 @@
   "chart": "TOP100",
   "source": "Melon",
   "artist": "FLARE U (플레어 유)",
-  "updated_at": "2026-12-23T21:00:00+09:00",
+  "updated_at": "2026-12-24T08:00:00+09:00",
   "snapshots": [
-    {
-      "snapshot_time": "2026-09-24T22:00:00+09:00",
-      "date": "2026-09-24",
-      "hour": 22,
-      "platform": "Melon",
-      "chart": "TOP100",
-      "source": "Melon",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-25T03:00:00+09:00",
-      "date": "2026-09-25",
-      "hour": 3,
-      "platform": "Melon",
-      "chart": "TOP100",
-      "source": "Melon",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-25T07:00:00+09:00",
-      "date": "2026-09-25",
-      "hour": 7,
-      "platform": "Melon",
-      "chart": "TOP100",
-      "source": "Melon",
-      "songs": []
-    },
     {
       "snapshot_time": "2026-09-25T10:00:00+09:00",
       "date": "2026-09-25",
@@ -3051,6 +3024,15 @@
       "snapshot_time": "2026-12-23T21:00:00+09:00",
       "date": "2026-12-23",
       "hour": 21,
+      "platform": "Melon",
+      "chart": "TOP100",
+      "source": "Melon",
+      "songs": []
+    },
+    {
+      "snapshot_time": "2026-12-24T08:00:00+09:00",
+      "date": "2026-12-24",
+      "hour": 8,
       "platform": "Melon",
       "chart": "TOP100",
       "source": "Melon",
