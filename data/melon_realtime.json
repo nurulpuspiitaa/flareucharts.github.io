@@ -3,26 +3,8 @@
   "chart": "Real-time",
   "source": "Guysome",
   "artist": "FLARE U (플레어 유)",
-  "updated_at": "2026-12-29T03:00:00+09:00",
+  "updated_at": "2026-12-29T11:00:00+09:00",
   "snapshots": [
-    {
-      "snapshot_time": "2026-09-30T06:00:00+09:00",
-      "date": "2026-09-30",
-      "hour": 6,
-      "platform": "Melon",
-      "chart": "Real-time",
-      "source": "Guysome",
-      "songs": []
-    },
-    {
-      "snapshot_time": "2026-09-30T10:00:00+09:00",
-      "date": "2026-09-30",
-      "hour": 10,
-      "platform": "Melon",
-      "chart": "Real-time",
-      "source": "Guysome",
-      "songs": []
-    },
     {
       "snapshot_time": "2026-09-30T17:00:00+09:00",
       "date": "2026-09-30",
@@ -3015,6 +2997,15 @@
       "snapshot_time": "2026-12-29T03:00:00+09:00",
       "date": "2026-12-29",
       "hour": 3,
+      "platform": "Melon",
+      "chart": "Real-time",
+      "source": "Guysome",
+      "songs": []
+    },
+    {
+      "snapshot_time": "2026-12-29T11:00:00+09:00",
+      "date": "2026-12-29",
+      "hour": 11,
       "platform": "Melon",
       "chart": "Real-time",
       "source": "Guysome",
