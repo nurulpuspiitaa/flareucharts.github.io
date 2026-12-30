@@ -3,17 +3,8 @@
   "chart": "Real-time",
   "source": "FLO API",
   "artist": "FLARE U (플레어 유)",
-  "updated_at": "2026-12-31T00:00:00+09:00",
+  "updated_at": "2026-12-31T06:00:00+09:00",
   "snapshots": [
-    {
-      "snapshot_time": "2026-10-02T05:00:00+09:00",
-      "date": "2026-10-02",
-      "hour": 5,
-      "platform": "FLO",
-      "chart": "Real-time",
-      "source": "FLO API",
-      "songs": []
-    },
     {
       "snapshot_time": "2026-10-02T09:00:00+09:00",
       "date": "2026-10-02",
@@ -3042,6 +3033,15 @@
       "snapshot_time": "2026-12-31T00:00:00+09:00",
       "date": "2026-12-31",
       "hour": 0,
+      "platform": "FLO",
+      "chart": "Real-time",
+      "source": "FLO API",
+      "songs": []
+    },
+    {
+      "snapshot_time": "2026-12-31T06:00:00+09:00",
+      "date": "2026-12-31",
+      "hour": 6,
       "platform": "FLO",
       "chart": "Real-time",
       "source": "FLO API",
